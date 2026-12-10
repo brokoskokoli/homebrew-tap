@@ -1,6 +1,6 @@
 cask "altswitch" do
-  version "1.4.0"
-  sha256 "01765a05b7fe10cb278e0c5151e76280f1289125dfa4d6a2fcf9440c8962e90e"
+  version "1.4.1"
+  sha256 "a536e88032bb51772f1cdfb718fef782aa1d6849287f5246e2da1ce22ed1549e"
 
   url "https://github.com/brokoskokoli/altswitch/releases/download/v#{version}/AltSwitch-#{version}.dmg"
   name "AltSwitch"
